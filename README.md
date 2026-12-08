@@ -3,7 +3,7 @@
 > Je conçois, je priorise et je livre des produits B2B en production, de la discovery au déploiement, avec des agents IA dans ma boucle de delivery tous les jours.
 > Ce dépôt présente ma réalisation la plus récente, **Samalid**, ainsi que le produit et la méthode qui l'entourent.
 
-**Contact :** cheick@cheickstudio.com · **Site :** [cheickstudio.com](https://cheickstudio.com) · **Produit en ligne :** [samalid.com](https://samalid.com)
+**Contact :** cheick@cheickstudio.com · **Site :** [cheickmedia.com](https://cheickmedia.com) · **Produit en ligne :** [samalid.com](https://samalid.com)
 **Disponibilité :** janvier à juin 2027, en freelance, à distance (Dakar, GMT : 1 h de décalage avec Paris en hiver).
 
 ---
