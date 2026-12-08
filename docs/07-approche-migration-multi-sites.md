@@ -8,18 +8,20 @@ Un socle commerce headless commun (par exemple MedusaJS) porte les fonctions par
 
 ```mermaid
 flowchart TB
-  PIM[(PIM<br/>référentiel produit)] --> CORE
-  CMS[(CMS<br/>contenu par marque)] --> F1 & F2 & F3
-  subgraph CORE[Socle commerce commun]
-    CAT[Catalogue et canaux de vente]
-    PRI[Prix B2B, listes de prix, remises]
-    ORD[Commandes]
-    CUS[Comptes entreprises et acheteurs]
+  PIM[("PIM<br/>référentiel produit")] --> CAT
+  CMS[("CMS<br/>contenu par marque")] --> F1
+  CMS --> F2
+  CMS --> F3
+  subgraph CORE["Socle commerce commun"]
+    CAT["Catalogue et canaux de vente"]
+    PRI["Prix B2B, listes de prix, remises"]
+    ORD["Commandes"]
+    CUS["Comptes entreprises et acheteurs"]
   end
-  CORE <--> OMS[(OMS / ERP<br/>exécution, facturation)]
-  CORE --> F1[Vitrine marque 1]
-  CORE --> F2[Vitrine marque 2]
-  CORE --> F3[Vitrine marque N]
+  ORD <--> OMS[("OMS / ERP<br/>exécution, facturation")]
+  CORE --> F1["Vitrine marque 1"]
+  CORE --> F2["Vitrine marque 2"]
+  CORE --> F3["Vitrine marque N"]
 ```
 
 ## Les 30 premiers jours : cadrer avant de migrer

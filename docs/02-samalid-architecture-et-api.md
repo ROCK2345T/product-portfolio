@@ -4,16 +4,16 @@
 
 ```mermaid
 flowchart LR
-  U[Utilisateur<br/>mobile ou ordinateur] --> W[Front SSR<br/>TanStack Start<br/>Cloudflare Workers]
-  W <--> C[(Back-end temps réel<br/>Convex : base, fonctions,<br/>crons, actions)]
-  C --> K{Cache partagé<br/>90 jours}
-  K -- absent --> D[DataForSEO<br/>Google Maps]
-  K -- repli --> O[OpenStreetMap<br/>Overpass + Nominatim]
-  C --> H[Vérification HLR<br/>opérateur télécom]
-  C --> E[Cascade décideurs<br/>Firecrawl → LLM →<br/>enrichissement e-mail]
-  C <--> P[Agrégateur de paiement<br/>Wave · Orange Money · carte]
-  C --> M[Resend<br/>e-mails transactionnels]
-  W --> A[Better Auth<br/>code e-mail · Google OAuth]
+  U["Utilisateur<br/>mobile ou ordinateur"] --> W["Front SSR<br/>TanStack Start<br/>Cloudflare Workers"]
+  W <--> C[("Back-end temps réel<br/>Convex")]
+  C --> K{"Cache partagé<br/>90 jours"}
+  K -- "absent" --> D["DataForSEO<br/>Google Maps"]
+  K -- "repli" --> O["OpenStreetMap<br/>Overpass et Nominatim"]
+  C --> H["Vérification HLR<br/>opérateur télécom"]
+  C --> E["Cascade décideurs<br/>Firecrawl, LLM,<br/>enrichissement e-mail"]
+  C <--> P["Agrégateur de paiement<br/>Wave, Orange Money, carte"]
+  C --> M["Resend<br/>e-mails transactionnels"]
+  W --> A["Better Auth<br/>code e-mail, Google OAuth"]
 ```
 
 ## Choix d'architecture et raisons
